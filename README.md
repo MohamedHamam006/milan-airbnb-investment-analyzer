@@ -54,9 +54,5 @@ milan_airbnb_analyzer/
 │   └── 03_analisi_sql.py
 ├── sql/             # SQLite DB & aggregated CSV outputs for Tableau Public
 └── README.md
-```
-
-*Note: Raw `.csv.gz` and heavy local files are excluded from GitHub. Estimates are built for educational and portfolio purposes.*
-
 ---
 Built by **Mohamed Hamam**

@@ -1,0 +1,8 @@
+room_type,host_type,num_annunci,quota_mercato_pct,prezzo_medio_notte,occupazione_media_gg,fatturato_medio_annuo
+Entire home/apt,Multi-host,10545,48.8,224.24,71.1,14880.0
+Entire home/apt,Host singolo/piccolo,8531,39.5,201.31,77.6,14281.0
+Private room,Multi-host,1270,5.9,167.32,54.4,5856.0
+Private room,Host singolo/piccolo,1182,5.5,120.73,52.0,4598.0
+Shared room,Multi-host,35,0.2,58.87,89.5,3870.0
+Hotel room,Multi-host,15,0.1,159.7,6.4,1114.0
+Shared room,Host singolo/piccolo,11,0.1,110.34,33.3,3139.0
